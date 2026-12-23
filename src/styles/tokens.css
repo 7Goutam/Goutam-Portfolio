@@ -1,0 +1,143 @@
+/* =========================================================
+   DESIGN TOKENS — Goutam Kumar Jha Portfolio
+   Edit these tokens to customize colors, typography, and spacing.
+   ========================================================= */
+
+:root {
+  /* Light Theme (Warm Editorial Paper) */
+  --bg: #fbf7f1;
+  --bg-subtle: #f4ede3;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --text: #1c1917;
+  --text-secondary: #4a433c;
+  --muted: #675f56;
+  --line: #e6dcd0;
+  --line-strong: #d4c6b5;
+
+  /* Brand Accent (Default: Terracotta) */
+  --accent: #c2410c;
+  --accent-hover: #9a3412;
+  --accent2: #0f766e;
+  --soft: #fbe6d8;
+  --soft2: #dff3f0;
+  --on-accent: #ffffff;
+
+  /* Typography */
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --max-w: 1120px;
+  --header-h: 68px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(28, 25, 23, 0.05);
+  --shadow-sm: 0 4px 12px rgba(28, 25, 23, 0.06);
+  --shadow-md: 0 12px 32px rgba(28, 25, 23, 0.09);
+  --shadow-lg: 0 24px 56px rgba(28, 25, 23, 0.14);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-mid: 280ms;
+  --dur-slow: 560ms;
+
+  color-scheme: light;
+}
+
+/* Dark Theme (Warm Espresso) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14110e;
+    --bg-subtle: #1a1612;
+    --surface: #1e1a16;
+    --surface-elevated: #26211c;
+    --text: #f4efe7;
+    --text-secondary: #d7cec1;
+    --muted: #b0a698;
+    --line: #322c25;
+    --line-strong: #453d34;
+
+    --accent: #fb8a5a;
+    --accent-hover: #fca57e;
+    --accent2: #5eead4;
+    --soft: #3b2a20;
+    --soft2: #163330;
+    --on-accent: #1a110b;
+
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.52);
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #14110e;
+  --bg-subtle: #1a1612;
+  --surface: #1e1a16;
+  --surface-elevated: #26211c;
+  --text: #f4efe7;
+  --text-secondary: #d7cec1;
+  --muted: #b0a698;
+  --line: #322c25;
+  --line-strong: #453d34;
+
+  --accent: #fb8a5a;
+  --accent-hover: #fca57e;
+  --accent2: #5eead4;
+  --soft: #3b2a20;
+  --soft2: #163330;
+  --on-accent: #1a110b;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 16px 38px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 28px 64px rgba(0, 0, 0, 0.52);
+
+  color-scheme: dark;
+}
+
+/* Optional Live Accent Swatches (from Design System playground) */
+:root[data-accent="teal"] {
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --accent2: #c2410c;
+  --soft: #dcf2ef;
+  --soft2: #fbe6d8;
+  --on-accent: #ffffff;
+}
+:root[data-theme="dark"][data-accent="teal"] {
+  --accent: #5eead4;
+  --accent-hover: #99f6e4;
+  --accent2: #fb8a5a;
+  --soft: #163330;
+  --soft2: #3b2a20;
+  --on-accent: #0c1f1d;
+}
+
+:root[data-accent="indigo"] {
+  --accent: #3730a3;
+  --accent-hover: #312e81;
+  --accent2: #0f766e;
+  --soft: #e5e7fb;
+  --soft2: #dcf2ef;
+  --on-accent: #ffffff;
+}
+:root[data-theme="dark"][data-accent="indigo"] {
+  --accent: #a5b4fc;
+  --accent-hover: #c7d2fe;
+  --accent2: #5eead4;
+  --soft: #25264a;
+  --soft2: #163330;
+  --on-accent: #141530;
+}
